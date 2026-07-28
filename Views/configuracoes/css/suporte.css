@@ -1,0 +1,47 @@
+/* Estilos dos accordions */
+.config-card {
+  background: var(--surface-container-lowest);
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+.config-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  cursor: pointer;
+  background: var(--surface-container-low);
+}
+.config-card-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.chevron-icon {
+  transition: transform 0.3s;
+}
+.config-card.open .chevron-icon {
+  transform: rotate(180deg);
+}
+.config-card-content {
+  max-height: 0;
+  padding: 0 1rem;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s;
+}
+.config-card.open .config-card-content {
+  max-height: 300px;
+  padding: 1rem;
+}
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--primary-container);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}

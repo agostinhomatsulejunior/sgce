@@ -1,0 +1,9 @@
+RewriteEngine On
+
+ErrorDocument 404 /Views/erros/404.php
+
+# nao aplicar a regra a propria pagina de erro (evita ciclo)
+RewriteCond %{REQUEST_URI} !^/Views/erros/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ - [R=404,L]

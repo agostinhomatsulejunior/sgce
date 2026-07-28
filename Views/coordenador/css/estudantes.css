@@ -1,0 +1,142 @@
+.e-card {
+  background: var(--surface-container-lowest);
+  border: 1px solid var(--surface-container);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 22px;
+}
+
+.e-filtros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+.e-campo label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  margin-bottom: 6px;
+}
+.e-campo select,
+.e-campo input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--outline-variant);
+  border-radius: 9px;
+  background: var(--surface-container-lowest);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+.e-campo select:focus,
+.e-campo input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-container);
+}
+.e-acoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+.e-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 20px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.e-btn .material-symbols-outlined {
+  font-size: 19px;
+}
+.e-btn-azul {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+.e-btn-azul:hover {
+  background: var(--primary-dim);
+}
+.e-btn-limpar {
+  background: var(--surface-container-low);
+  color: var(--on-surface-variant);
+}
+.e-btn-limpar:hover {
+  background: var(--surface-container);
+}
+
+.e-titulo-seccao {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--on-surface);
+}
+.e-titulo-seccao .contagem {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+}
+
+.e-tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.e-tabela thead th {
+  text-align: left;
+  padding: 11px 12px;
+  background: var(--surface-container-low);
+  color: var(--on-surface-variant);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.e-tabela tbody td {
+  padding: 12px;
+  border-bottom: 1px solid var(--surface-container);
+  color: var(--on-surface);
+}
+.e-tabela tbody tr:hover {
+  background: var(--surface-container-low);
+}
+.e-avatar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.e-avatar .inicial {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary-container);
+  color: var(--primary-dim);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.e-vazio {
+  text-align: center;
+  padding: 44px 20px;
+  color: var(--on-surface-variant);
+}
+.e-vazio .material-symbols-outlined {
+  font-size: 42px;
+  color: var(--outline-variant);
+}

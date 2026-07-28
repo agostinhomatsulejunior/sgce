@@ -1,0 +1,11 @@
+# Credenciais locais (nunca versionar)
+core/config.local.php
+
+# Ficheiros de sistema
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# Cache de fontes do FPDF
+lib/fpdf/font/*.mtx
+lib/fpdf/font/*.z
